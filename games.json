@@ -1,5 +1,13 @@
 [
   {
+    "appName": "digit-gel",
+    "title": "(NEW) 젤리젤리",
+    "desc": "같은 숫자 젤리를 합쳐 32768에 도전해요",
+    "accent": "#A88AFF",
+    "icon": "https://cdn.jsdelivr.net/gh/Aiden-Kwak/appintoss-promo@main/icons/digit-gel.png",
+    "url": "intoss://digit-gel"
+  },
+  {
     "appName": "kick-apple",
     "title": "(🔥 인기) 사과부수기",
     "desc": "사과게임으로 2분만에 IQ 테스트",
